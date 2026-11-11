@@ -1,0 +1,8 @@
+# Tema de la app: modo noche
+[theme]
+base = "dark"
+primaryColor = "#60A5FA"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#16213A"
+textColor = "#E2E8F0"
+font = "sans-serif"
