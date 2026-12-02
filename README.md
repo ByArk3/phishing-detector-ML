@@ -1,6 +1,8 @@
-# Sistema de detección de correos electrónicos de phishing
+# Sistema de detección de correos electrónicos de phishing usando regresión logística
 
 Sistema de detección de correos electrónicos de phishing mediante aprendizaje automático y procesamiento de lenguaje natural.
+
+**Modelo:** regresión logística (aprendizaje supervisado, clasificación binaria) de scikit-learn, con C = 10 elegido con el conjunto de validación y `class_weight="balanced"`. Recibe el texto del correo convertido con TF-IDF (hasta 5 000 términos) más 6 características estructurales, y devuelve la probabilidad de phishing: si es 0,5 o más, el correo es PHISHING; si no, es LEGÍTIMO.
 
 **Universidad Privada Antenor Orrego (UPAO)**
 Facultad de Ingeniería - Escuela de Ingeniería de Computación y Sistemas
